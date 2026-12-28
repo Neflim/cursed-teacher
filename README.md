@@ -6,9 +6,12 @@ Empezó en 2020 como proyecto de la secundaria y se terminó en 2026.
 
 ## Jugar
 
-En **Releases** está `Instalar Cursed Teacher.exe` (Windows de 64 bits, unos 400 MB instalado). No pide permisos de administrador.
+En **Releases** está `Cursed-Teacher-1.0.zip` (Windows de 64 bits, unos 400 MB descomprimido):
 
-Como no está firmado, Windows puede mostrar "Windows protegió su PC": se entra en **Más información** y después en **Ejecutar de todas formas**.
+1. Clic derecho > **Extraer todo**. No abrirlo desde adentro del ZIP.
+2. Entrar en la carpeta y abrir `Cursed Teacher.exe`.
+
+No instala nada: para sacarlo alcanza con borrar la carpeta. Como el juego no está firmado, Windows puede preguntar antes de abrirlo la primera vez.
 
 ## Abrirlo en Unity
 
@@ -16,11 +19,6 @@ Como no está firmado, Windows puede mostrar "Windows protegió su PC": se entra
 - La partida es la escena `Assets/_ssets/Pruebas juego/Pruebas Juego (3).unity`; el menú, `Assets/Scenes/Menu.unity`.
 - Cómo está armado y qué se puede ajustar: `Assets/Escuela/LEEME.txt`.
 - Lo que quedó pendiente: `Assets/Escuela/PENDIENTES.txt`.
-- Para rehacer el instalador después de compilar el juego:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File Instalador\armar.ps1 -Juego "carpeta del juego compilado"
-```
 
 ## Créditos y licencias
 

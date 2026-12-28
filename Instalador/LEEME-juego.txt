@@ -1,8 +1,0 @@
-CURSED TEACHER
-
-Para jugar: abrí "Cursed Teacher.exe". Conviene jugarlo a oscuras y con auriculares.
-Los controles están en el menú, en Guía.
-
-Para sacarlo: abrí "Desinstalar.exe", o desde Configuración de Windows > Aplicaciones.
-
-El profesor es "The Bouncer" de Jungle Jim (Sketchfab, licencia CC BY 4.0).

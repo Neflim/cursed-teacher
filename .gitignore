@@ -19,6 +19,6 @@
 .vscode/
 .idea/
 
-# El instalador y el juego compilado van en Releases
+# El juego compilado va en Releases
 *.exe
 *.zip
