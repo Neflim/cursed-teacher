@@ -1,0 +1,112 @@
+Texturas, sonidos, modelos e interfaz de la escuela (diciembre de 2026)
+
+COMO ESTA ARMADA LA ESCENA
+- Escuela/Planta baja y Escuela/Primer piso: paredes, pisos, techos, luces y un grupo por cada cuarto.
+- Escuela/Talleres y patio grande: la parte nueva. Dibujo, metalurgica, base de datos, programacion,
+  turismo, agencia, comedor, cocina, despensa, lavadero, banos, patio grande y patio de atras.
+  Cada mueble es un objeto suelto: se elige, se mueve (W), se gira (E) o se borra.
+- Muebles nuevos: arrastralos desde la carpeta Escuela/Muebles a la escena. Ya vienen a medida real.
+  12.8 unidades son un metro.
+- Escuela/Lugares para libros y pilas: cada marca es un lugar donde puede aparecer un libro o una pila.
+  Se pueden mover, borrar o duplicar (Ctrl+D). Tienen que quedar apoyados y al alcance de la mano.
+  El profesor tambien los usa para patrullar de cuarto en cuarto.
+- Tablero electrico: la luz esta dividida en tres partes (planta baja, primer piso, y talleres con el patio). El campo
+  Circuito dice cual prende. Hay varios de cada uno y en cada partida queda uno solo, al azar. Se pueden mover o
+  duplicar, pero tiene que haber por lo menos uno de cada circuito. Los de planta baja estan a proposito en las
+  zonas con llave (porteria, administracion y biblioteca); los de primer piso tienen que quedar en la parte abierta,
+  porque sin luz no anda la computadora que da la primera llave.
+- Si moves paredes, puertas, escaleras o muebles, usa el menu "Cursed Teacher > Recalcular caminos del
+  profesor" y guarda la escena: si no, el profesor va a querer caminar por donde ahora hay otra cosa.
+
+LLAVES Y ACERTIJOS
+- Zonas cerradas: patio y talleres (llave azul), biblioteca (naranja), porteria (verde) y administracion (roja).
+  En cada Puerta, el campo Llave dice con cual se abre. En cada marca de libros, el campo Zona dice en que
+  zona esta: si moves una marca a otra zona, cambialo, porque con eso se reparten los libros.
+- Los puestos: "Puesto de informatica" (sala de computacion), "Pedido de turismo" (agencia de viajes),
+  "Puesto de alimentos" (cocina) y "Trabajo del dia" (metalurgica), que tiene los tres de taller y sortea uno.
+- Cada carrera tiene tres versiones (lista Versiones del Puesto) y en cada partida toca una, con datos al azar:
+    Informatica: robot, contrasena en binario, programa con errores.
+    Turismo: circuito, valijas perdidas, horarios de micros.
+    Alimentos: receta, orden de una elaboracion, guardar la mercaderia.
+- Informatica siempre da la llave del patio. Las otras tres se mezclan en cada partida (objeto "Sorteo de llaves").
+- El boton "Necesita Luz" de cada Puesto decide si hace falta haber levantado la termica.
+- Los textos y los datos de cada acertijo estan en los scripts que empiezan con "Acertijo".
+
+TUS VOCES
+Copia los audios en Assets/Resources/Voces con los nombres que dice el LEEME.txt de esa carpeta. No hay que tocar
+nada mas: suenan solos, y los de la presentacion hacen que cada dibujo espere a que termines de hablar.
+
+COMO PONER TUS IMAGENES
+En la carpeta Escuela/Carteles esta cada cartel y cada lamina como un PNG suelto. Para cambiar uno,
+reemplaza el archivo por el tuyo con el mismo nombre y las mismas proporciones (las laminas son de
+720 x 1024 las paradas y 1024 x 720 las acostadas) y Unity lo actualiza solo en todos los lugares donde esta.
+No cambies los datos de estas, porque se usan para resolver los acertijos: lugares para conocer, codigos de aeropuerto,
+horarios de micros, recetario, consejos de elaboracion, donde se guarda, binario, guia de programacion, codigo de
+colores, medidas de una mesa y tabla para roscar.
+
+LO QUE QUEDO PENDIENTE
+La lista esta en Assets/Escuela/PENDIENTES.txt y se ve en el juego: Menu > Guia > Lo que falta. Si editas ese archivo
+cambia tambien en el juego. El renglon === separa las dos columnas.
+
+LOS AÑOS (objeto "Dificultad", lista Niveles)
+- Primero, cuarto, septimo y mesa de examen. Cuarto usa los valores tal como estan en Juego, Reparto y el profesor;
+  los demas suman, restan o multiplican sobre esos, asi que si cambias uno se mueven los cuatro.
+- La mesa se abre aprobando septimo con 7 o mas. Las notas y los tiempos quedan guardados en la computadora.
+- No subas Persecucion de 1.15: el profesor correria casi como el alumno y no se lo podria dejar atras.
+
+EL BOLETIN (script Boletin, en las escenas Ganar y Perder)
+- Escapando se arranca de 10: menos 1 por golpe, menos 1 cada 3 errores en los acertijos (hasta 2) y menos 1 por cada
+  5 minutos que pasen de 15 (hasta 3). Nunca baja de 4. Perdiendo es de 1 a 4, segun los libros.
+- Las frases del profesor estan en el metodo Observacion.
+
+EL OTRO FINAL (objeto "Final de la cadena")
+- Seis cosas: el plano (biblioteca), las cuchillas (metalurgica), los canos (porteria), el bulon (base de datos o
+  programacion), las manijas (turismo o agencia) y el aceite (cocina o despensa). En cada partida cambian de lugar.
+  Aparecen en las mismas marcas que los libros; en la lista Partes se elige en que cuartos.
+- Se arma en los bancos con morsa de metalurgica y se corta la cadena de la entrada manteniendo la E.
+  Cuanto tarda y cada cuanto hace ruido se cambia en el objeto "Cadena de la entrada".
+
+DONDE SE AJUSTA LA DIFICULTAD (elegi el objeto y mira el Inspector). Estos son los valores de cuarto
+- Juego: horas para ganar (1000) y golpes para perder (3).
+- Heridas (en la pantalla del juego): los golpes no se muestran con una barra; aca se ajusta cuanto se cierran los bordes
+  de la vista y que tan fuerte se escucha la respiracion con el primer golpe y con el ultimo.
+- Reparto de libros y pilas: cuantas pilas hay (7), con cuantos libros restantes da la pista (1) y a que
+  distancia arranca el profesor. Los libros son siempre los justos para llegar a las horas.
+- Energia: si la luz se corta cuando suena el timbre, y si alguna parte arranca con luz.
+- Enemy (IAVidaSeguir): velocidades, cuanto ve y escucha, los segundos que se queda pensando (5), la tregua
+  despues de perderte (45) y la paciencia antes de acercarse (110). "Lo que aprende": cada cuantos libros se pone mas
+  insistente (3) y despues de cuantas escondidas revisa los armarios (eso lo decide el año).
+- Baldosas flojas: cuantas hay lo decide el año; aca se cambia desde que distancia las escucha el profesor.
+- Player (PlayerController): velocidad al caminar y correr, y segundos de aire (6 corriendo, 8 para recuperar).
+- Player > CameraPlayer > Lintern: cuanto dura la bateria (dos minutos y medio; cada pila suma uno), los segundos de reserva (10) y el descanso (12).
+- Ahorro de luces: a que distancia se apagan las luces que no se ven. Mas bajo = anda mas fluido.
+
+TEXTURAS (todas CC0, uso libre sin obligacion de citar)
+- Revoque_*: "Painted Plaster Wall" de Poly Haven - https://polyhaven.com/a/painted_plaster_wall
+- Bloque_*:  "Concrete Block Wall" de Poly Haven - https://polyhaven.com/a/concrete_block_wall
+- Mosaico_*: "Tiles043" de ambientCG - https://ambientcg.com/a/Tiles043
+- Pasto: "Leafy Grass" de Poly Haven - https://polyhaven.com/a/leafy_grass
+
+MODELOS (todos CC0)
+- Puertas: "Breakable Entrances" de loafbrr - https://loafbrr.itch.io.
+- Poly Haven (https://polyhaven.com/a/ mas el nombre de la carpeta): WetFloorSign_01, bench_vice_01,
+  classic_laptop, drawer_cabinet, korean_fire_extinguisher_01, metal_office_desk, metal_tool_chest,
+  metal_trash_can, painted_wooden_bench, plastic_crate_02, potted_plant_04, standing_chalkboard_01,
+  steel_frame_shelves_01, street_lamp_02, wall_clock, worn_metal_rack.
+- El armario para esconderse, el pizarron, los carteles, las laminas, los libros, la linterna, el tablero
+  electrico, los arboles, los banos, las maquinas de los talleres, la cadena y las piezas de la cortadora: hechos para este juego.
+- El resto de los muebles son los de 2020, llevados a medida real.
+- El profesor es "The Bouncer" de Jungle Jim (Sketchfab, CC BY 4.0): hay que mantenerlo en los creditos.
+
+SONIDOS
+- "RPG sounds" e "Interface Sounds" de Kenney (CC0) - https://kenney.nl
+- latido, golpe, ambiente, te_vio, timbre, jadeo, manotazo, termica, zumbido, llave, candado, tecla, acierto, error, chispazo, respiracion,
+  baldosa, pieza, armar, cadena, corte y cadena_cae: hechos con codigo para este juego.
+
+INTERFAZ: dibujos hechos para este juego.
+
+COMO CAMBIAR LOS COLORES
+Entra a Materiales y toca "Pared pasillo", "Pared aula", "Pared oficina", "Pared patio" o las de la
+parte nueva ("Pared dibujo", "Pared metalurgica", "Pared turismo", etc.).
+Ahi estan el color de arriba, el color y alto del zocalo y cuantos metros ocupa la textura.
+Los que dicen "(primer piso)" son los mismos para la planta de arriba.

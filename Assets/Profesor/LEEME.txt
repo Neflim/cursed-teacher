@@ -1,0 +1,7 @@
+Modelo del profesor: "The Bouncer (animated)" de Jungle Jim
+https://sketchfab.com/3d-models/the-bouncer-animated-50a28264cb64498b84027627a67b7fb6
+Licencia: Creative Commons Attribution 4.0 - http://creativecommons.org/licenses/by/4.0/
+Hay que dejar este credito en el juego.
+
+Cambios hechos: ojeras mas oscuras, altura de 1,90 m a la escala del juego,
+se saco la piel que queda tapada por la ropa y se agregaron movimientos nuevos.

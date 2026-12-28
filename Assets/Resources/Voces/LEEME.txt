@@ -1,0 +1,31 @@
+VOCES DEL PERSONAJE
+
+Copia aca los audios (WAV, MP3 u OGG) con estos nombres y ya suenan solos en el juego.
+Con varias versiones el juego las va variando: golpe-1, golpe-2, golpe-3...
+Conviene grabar 3 o 4 de las que mas se repiten.
+
+EN LA PARTIDA
+  golpe        cuando el profesor te pega
+  sin-aire     cuando te quedas sin aire de correr
+  te-vio       cuando el profesor te descubre
+  libro        al juntar un libro de horas
+  pila         al agarrar una pila
+  sin-pilas    cuando se agota la linterna
+  cerrada      al probar una puerta cerrada con llave
+  sin-luz      al querer usar algo que necesita electricidad
+  termica      al levantar la termica
+  apunte       al copiar una lamina en el cuaderno
+  error        cuando te equivocas en un acertijo
+  acierto      cuando resolves un acertijo
+  llave        al agarrar una llave
+  timbre       cuando suena el timbre y hay que escapar
+  escapar      al salir de la escuela
+  perder       con el tercer golpe
+
+EN LA PRESENTACION (una por dibujo; el dibujo espera a que termines de hablar)
+  intro-01  intro-02  intro-03  ...  intro-10
+
+CONSEJOS
+- Graba en un cuarto con cortinas o ropa, a un palmo del microfono, sin ventilador ni tele.
+- Corta el silencio del principio, asi la voz sale justo en el momento.
+- No grites pegado al microfono: alejate un poco para que no sature.

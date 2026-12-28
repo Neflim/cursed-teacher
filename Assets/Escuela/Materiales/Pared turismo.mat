@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Pared turismo
+  m_Shader: {fileID: 4800000, guid: a8820ad24ec255748b5433ce11febabd, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _SOLODIBUJO_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BumpMap:
+        m_Texture: {fileID: 2800000, guid: e0754ead79b55024599136aaa75ecfbd, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 24ed7cd805c7e66449edb07fb1018c6d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Rugosidad:
+        m_Texture: {fileID: 2800000, guid: 298d32e11d6886a49bd26d0ed68e1044, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AltoZocalo: 1.4
+    - _Fuerza: 1
+    - _Junta: 0
+    - _Lustre: 0.25
+    - _LustreZocalo: 0.5
+    - _Medio: 0.24530855
+    - _Metros: 2.4
+    - _NivelPiso: 0
+    - _SoloDibujo: 1
+    - _Unidades: 12.8
+    m_Colors:
+    - _Color: {r: 0.8, g: 0.78, b: 0.7, a: 1}
+    - _ColorZocalo: {r: 0.7, g: 0.31, b: 0.08, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

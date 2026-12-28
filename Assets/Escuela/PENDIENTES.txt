@@ -1,0 +1,34 @@
+PARA JUGAR MÁS HORAS
+- La semana: cinco noches, de lunes a viernes, con historia y progreso guardado. Cada noche abre otra parte de la escuela y suma una regla. El viernes es la partida completa.
+- Horas extra: modo sin fin. Los libros reaparecen, el profesor empeora y gana quien junte más horas.
+
+PARA QUE CADA PARTIDA SEA DISTINTA
+- Robar el examen (la idea de 2020): opcional, en una caja fuerte de administración, con los números repartidos por las zonas cerradas. Más nota y otro final.
+- Distraer al profesor: tirarle un borrador o prender una radio.
+- Un suceso al azar por partida: timbre falso, tormenta, un aula que aparece cerrada.
+- Verlo cruzar un pasillo en el primer minuto, sin que te persiga.
+
+IDEAS DE AMIGOS
+- Pistola de agua escondida, muy difícil de conseguir: tres tiros que lo frenan unos segundos y después se enoja más. Podría ser el premio por aprobar 7.º año.
+- Cooperativo de 2 a 4 jugadores.
+
+OTRO JUEGO
+- Terror en una casa: recorrés siempre lo mismo y cada vez hay algo cambiado.
+===
+PARA DARLE MÁS PERSONALIDAD
+- Grabar las voces del alumno (carpeta Resources/Voces).
+- Cambiar carteles y láminas por dibujos propios (carpeta Escuela/Carteles).
+
+PARA REVISAR
+- Que alguien de Alimentos mire los pasos, las recetas y las temperaturas.
+- Que alguien de taller mire los colores de los cables y las velocidades de la agujereadora.
+- Ver si la linterna quedó corta y cómo suena la respiración.
+- Probar 7.º año y la mesa de examen: los números son de arranque.
+
+ANTES DE PUBLICARLO
+- Cambiar la música de Berserk y de Isaac y el sonido "You Died". Ver de dónde salió la del menú, opciones y créditos.
+- No usar el nombre real de la escuela ni de personas sin permiso.
+- Mantener el crédito de The Bouncer (Jungle Jim, CC BY 4.0).
+- Que lo jueguen de 3 a 5 personas sin ayuda, y anotar cuánto tardan y dónde se traban.
+- Sacar esta lista del menú (el botón "Lo que falta" de la guía).
+- Subirlo gratis a itch.io. Steam, solo si ahí funciona.
